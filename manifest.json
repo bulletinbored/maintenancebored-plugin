@@ -1,0 +1,17 @@
+{
+  "name": "maintenancebored",
+  "version": "1.0.1",
+  "author": "Bulletinbored contributors",
+  "description": "Maintenance and coming soon pages with administrator bypass and browser-based settings.",
+  "bootstrap": "maintenancebored.php",
+  "license": "0BSD",
+  "files": [
+    "manifest.json",
+    "maintenancebored.php",
+    "assets/coming-soon.css",
+    "lang/en.json",
+    "lang/it.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
