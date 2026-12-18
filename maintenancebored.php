@@ -2,7 +2,7 @@
 /**
  * Plugin Name: maintenancebored
  * Version: 1.0.0
- * Author: bulletinbored contributors
+ * Author: mlzog
  * Description: Coming soon / maintenance switch for bulletinbored.
  * License: 0BSD
  */
