@@ -1,6 +1,6 @@
 # maintenancebored
 
-A small Bulletinbored plugin that shows a branded **coming soon** or **maintenance** page to visitors while authenticated administrators can keep using the forum.
+A small bulletinbored plugin that shows a branded **coming soon** or **maintenance** page to visitors while authenticated administrators can keep using the forum.
 
 ## Install or update
 
@@ -32,6 +32,6 @@ The plugin does not change the core, database schema, forum content or theme, an
 
 ## Compatibility
 
-Designed for Bulletinbored with PHP 8.1+ and the current plugin manager (`PluginManager::loadEnabled`, `getSetting`, `setSetting`, `registerRoute`, `addHook`). The 1.0.1 changes were checked against the core's plugin hooks, router and admin templates, and ZIP contents were validated. PHP runtime tests and a live installation test remain to be done.
+Designed for bulletinbored with PHP 8.1+ and the current plugin manager (`PluginManager::loadEnabled`, `getSetting`, `setSetting`, `registerRoute`, `addHook`). The 1.0.1 changes were checked against the core's plugin hooks, router and admin templates, and ZIP contents were validated. PHP runtime tests and a live installation test remain to be done.
 
 License: 0BSD.

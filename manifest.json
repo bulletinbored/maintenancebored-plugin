@@ -1,7 +1,7 @@
 {
   "name": "maintenancebored",
   "version": "1.0.1",
-  "author": "Bulletinbored contributors",
+  "author": "bulletinbored contributors",
   "description": "Maintenance and coming soon pages with administrator bypass and browser-based settings.",
   "bootstrap": "maintenancebored.php",
   "license": "0BSD",

@@ -2,8 +2,8 @@
 /**
  * Plugin Name: maintenancebored
  * Version: 1.0.1
- * Author: Bulletinbored contributors
- * Description: Coming soon / maintenance switch for Bulletinbored.
+ * Author: bulletinbored contributors
+ * Description: Coming soon / maintenance switch for bulletinbored.
  * License: 0BSD
  */
 
@@ -246,7 +246,7 @@ function maintenancebored_admin(): array
             </form>
         </div>
     </div>
-    <p class="text-muted small mt-3">La pagina protegge le richieste gestite da Bulletinbored, non i file statici o gli endpoint PHP autonomi.</p>
+    <p class="text-muted small mt-3">La pagina protegge le richieste gestite da bulletinbored, non i file statici o gli endpoint PHP autonomi.</p>
     <?php
     require dirname(__DIR__, 2) . '/views/admin_footer.php';
     $html = (string)ob_get_clean();
