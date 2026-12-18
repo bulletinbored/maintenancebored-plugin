@@ -1,15 +1,14 @@
 # maintenancebored
 
-A small bulletinbored plugin that shows a branded **coming soon** or **maintenance** page to visitors while authenticated administrators can keep using the forum.
+A small bulletinbored plugin that shows a generic **coming soon** or **maintenance** page to visitors while authenticated administrators can keep using the forum.
 
 ## Install or update
 
-1. For a fresh install, go to **Admin → Plugins** and upload the ZIP.
-2. If replacing version 1.0.0, disable the old plugin first and overwrite the contents of `plugins/maintenancebored/` using the hosting file manager. The ordinary ZIP installer refuses packages that are already installed. Alternatively remove the old plugin and reinstall if you do not need to preserve its settings.
-3. Enable **maintenancebored**.
-4. Open **Admin → Extensions → Coming soon / manutenzione** in the sidebar (direct URL: `/admin/maintenancebored`).
-5. Customize the site name, tagline and message; choose a mode; save.
-6. Test in a private/incognito browser window. Do not log out until you have verified `/login` works.
+1. Go to **Admin → Plugins** and upload the ZIP.
+2. Enable **maintenancebored**.
+3. Open **Admin → Extensions → Coming soon / manutenzione** in the sidebar (direct URL: `/admin/maintenancebored`).
+4. Customize the site name, tagline and message; choose a mode; save.
+5. Test in a private/incognito browser window. Do not log out until you have verified `/login` works.
 
 By default, enabling the plugin activates the public coming-soon page immediately. An explicitly saved inactive setting is preserved across upgrades and re-enabling; use the switch in the settings page to turn it on again. To reopen the forum while keeping the settings accessible, switch off **Attiva la pagina pubblica** and save.
 

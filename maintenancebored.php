@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: maintenancebored
- * Version: 1.0.1
+ * Version: 1.0.0
  * Author: bulletinbored contributors
  * Description: Coming soon / maintenance switch for bulletinbored.
  * License: 0BSD
@@ -120,7 +120,7 @@ function maintenancebored_gate(): void
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow, noarchive">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#f5f5f5">
     <meta name="description" content="<?= $metaDescription ?>">
     <title><?= $siteName ?> — <?= $mode === 'maintenance' ? 'Manutenzione' : 'In arrivo' ?></title>
     <link rel="stylesheet" href="<?= $stylesheet ?>">
